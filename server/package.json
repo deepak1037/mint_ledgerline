@@ -1,0 +1,14 @@
+{
+  "name": "ledgerline-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tiny Plaid token server for the Ledgerline Android app. Holds Plaid keys and bank access tokens; stores no transactions.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "dependencies": {
+    "express": "5.3.0",
+    "plaid": "52.0.0"
+  }
+}
